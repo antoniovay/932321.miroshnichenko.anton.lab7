@@ -70,6 +70,8 @@ fetch('/api/photos/1', {
 - CRUD-функции реализованы и модульны.
 - REST-маршруты работают.
 
+# Инструкции
+
 ## Инструкция по запуску
 
 1. Установить Node.js с сайта https://nodejs.org/.
@@ -90,3 +92,10 @@ fetch('/api/photos/1', {
 ## Остановка сервера
 
 В терминале нажать сочетание клавиш `C + Ctrl` (`C + Control`)
+
+## API
+
+- Случайная цитата: http://localhost:3000/api/quote
+- С фильтрацией по языку http://localhost:3000/api/quote?lang=en
+- Таблица фото http://localhost:3000/api/photos
+- С фильтрацией по альбому http://localhost:3000/api/photos?album_id=1
