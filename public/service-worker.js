@@ -6,7 +6,8 @@ const FILES_TO_CACHE = [
     '/index.html',
     '/style.css',
     '/script.js',
-    '/manifest.json'
+    '/manifest.json',
+    '/images/'
 ];
 
 // Установка Service Worker и кеширование файлов
